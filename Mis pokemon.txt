@@ -1,7 +1,7 @@
 Slot	Nick		Nivel	ID	
 1	Bulbasaur	5	1
-2	Caterpie	4	2			
-3				
+2	Metapod		7	2			
+3	Kakuna		6	3			
 4				
 5				
 6				

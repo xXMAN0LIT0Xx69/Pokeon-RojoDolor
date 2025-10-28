@@ -8,11 +8,11 @@ ID	Nombre		Tipo
 0007 	Squirtle 	Agua 
 0008 	Wartortle 	Agua 	
 0009 	Blastoise 	Agua
-0010	Caterpie	Bicho			
-0011			
+0010				
+0011	Metapod		Bicho			
 0012			
 0013			
-0014			
+0014	Kakuna		Bicho		
 0015			
 0016			
 0017			
